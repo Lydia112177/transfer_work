@@ -1,0 +1,151 @@
+/* Dashboard Styles - Separate CSS File */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+/* Top Horizontal Dashboard */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #0e8841;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 20px;
+    z-index: 1000;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #27ae60;
+}
+
+
+.content {
+    margin-top: 50px; /* space for navbar */
+    padding: 10px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: #056608;
+}
+/* 🌿 Modern Green Styling */
+.form-wrapper {
+    width: 60%;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.form-wrapper h2 {
+    background: #0a8f3c;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin: -30px -30px 20px -30px;
+    border-radius: 12px 12px 0 0;
+}
+
+.form-wrapper label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-wrapper select,
+.form-wrapper input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: #f1f1f1;
+    font-size: 14px;
+}
+
+.form-wrapper button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #0a8f3c;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.form-wrapper button:hover {
+    background: #086f30;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+/* Navbar styling */
+
+/* Main content */
+.main-content {
+    padding: 20px;
+}
+
+/* Table Styling */
+.transfer-table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.transfer-table th, 
+.transfer-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.transfer-table th {
+    background: #34495e;
+    color: white;
+}
+
+.transfer-table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* Action Buttons */
+.approve-btn {
+    color: green;
+    font-weight: bold;
+}
+
+.reject-btn {
+    color: red;
+    font-weight: bold;
+}
